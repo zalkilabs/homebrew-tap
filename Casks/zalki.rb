@@ -1,9 +1,9 @@
 cask "zalki" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.0-rc.11"
-  sha256 arm:   "66d232d1ae4977aabfdc49d637864981b40c68c8bedb3b5eadc462b0812d8bf5",
-         intel: "3229564ef52853e803cac663f43da9d0a1a781ea448299d85a845822df610a9d"
+  version "0.1.0-rc.12"
+  sha256 arm:   "f58b5b192bc1b0e565de98086cb0deae8a92aa2bce8b8a47ad0632c11ff4bfe6",
+         intel: "52c40c4b2de3bb987aa9c8470dbd3f50e2db5059320b96ff41f1dbe55de09813"
 
   url "https://github.com/zalkilabs/zalki/releases/download/v#{version}/zalki_#{version}_darwin_#{arch}.tar.gz"
   name "Zalki"
