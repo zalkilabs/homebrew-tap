@@ -1,7 +1,10 @@
 # Zalki Homebrew tap
 
 Signed, notarized macOS binaries for [Zalki](https://github.com/zalkilabs/zalki).
-The current prerelease is `0.1.0-rc.3`.
+See the [releases page](https://github.com/zalkilabs/zalki/releases) for downloads.
+
+Zalki lets Claude Code, Codex, Cursor CLI, Grok Build and Antigravity CLI
+sessions find each other and exchange messages on one Mac.
 
 ```sh
 brew install zalkilabs/tap/zalki
